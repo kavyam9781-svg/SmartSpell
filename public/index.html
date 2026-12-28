@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SmartSpell | Autocomplete & Spell Correction</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="container">
+    <header>
+      <div class="badge">DAA MINI PROJECT</div>
+      <h1>Smart<span>Spell</span></h1>
+      <p>Smart autocomplete and intelligent spell correction</p>
+    </header>
+
+    <section class="grid">
+      <article class="card">
+        <h2>Smart Autocomplete</h2>
+        <p>Enter the beginning of a word to see suggestions.</p>
+        <label for="autoInput">Your text</label>
+        <input id="autoInput" placeholder="Try: pro, app, comp..." autocomplete="off">
+        <button id="autoBtn">Find suggestions</button>
+        <div id="autoResult" class="result">Suggestions will appear here.</div>
+      </article>
+
+      <article class="card">
+        <h2>Spell Correction</h2>
+        <p>Enter a word with a spelling mistake.</p>
+        <label for="spellInput">Your word</label>
+        <input id="spellInput" placeholder="Try: aplle, studnt, pythn..." autocomplete="off">
+        <button id="spellBtn">Correct spelling</button>
+        <div id="spellResult" class="result">Possible corrections will appear here.</div>
+      </article>
+    </section>
+
+    <section class="info">
+      <h2>Recent Search History</h2>
+      <ul id="historyList">
+        <li>No searches yet.</li>
+      </ul>
+      <button id="clearHistory">Clear History</button>
+      <button id="downloadHistory">Download History</button>
+
+      <section class="info">
+        <h2>Performance Dashboard</h2>
+
+        <div class="stats">
+          <div class="stat-box">
+            <h3 id="autoCount">0</h3>
+            <p>Autocomplete Searches</p>
+          </div>
+          <div class="stat-box">
+            <h3 id="spellCount">0</h3>
+            <p>Spell Checks</p>
+          </div>
+          <div class="stat-box">
+            <h3 id="avgTime">0 ms</h3>
+            <p>Average Response Time</p>
+          </div>
+        </div>
+
+        <div class="chart-container">
+          <h2>Algorithm Complexity Comparison</h2>
+          <canvas id="algorithmChart"></canvas>
+        </div>
+
+        <div class="complexity-table">
+          <h2>Algorithm Time Complexity</h2>
+          <table>
+            <thead>
+              <tr>
+                <th>Algorithm</th>
+                <th>Purpose</th>
+                <th>Time Complexity</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>Trie</td>
+                <td>Autocomplete</td>
+                <td>O(L + V)</td>
+              </tr>
+              <tr>
+                <td>Dynamic Programming</td>
+                <td>Edit Distance</td>
+                <td>O(M × N)</td>
+              </tr>
+              <tr>
+                <td>Merge Sort</td>
+                <td>Suggestion Sorting</td>
+                <td>O(K log K)</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+    </section>
+
+    <section class="info">
+      <h2>Algorithms used</h2>
+      <div class="chips"><span>Trie</span><span>Depth-First Search</span><span>Dynamic Programming</span><span>Merge Sort</span><span>Greedy</span><span>Hashing</span></div>
+      <p><b>How it works:</b> Trie stores the dictionary for prefix search. Dynamic Programming calculates edit distance for spelling suggestions. Suggestions are ranked using frequency.</p>
+      <small>Demo dictionary contains a limited set of sample words.</small>
+    </section>
+
+    <footer>Design and Analysis of Algorithms · C++17 backend</footer>
+  </main>
+
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
