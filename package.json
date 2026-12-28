@@ -1,0 +1,9 @@
+{
+  "name": "smartspell",
+  "version": "1.0.0",
+  "description": "Smart Autocomplete and Spell Corrector using Trie Data Structure",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  }
+}
